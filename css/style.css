@@ -1,0 +1,41 @@
+:root{--c1:#D9D28B;--c2:#B2BD7E;--c3:#8E9162;--c4:#6A795D;--gelap:#2f3a28;--latar:#f7f7ec}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Alegreya Sans',sans-serif;font-size:1.05rem;line-height:1.6;background:var(--latar);color:var(--gelap)}
+h1,h2,h3,.merek{font-family:Alegreya,serif;line-height:1.2}
+header{position:sticky;top:0;z-index:5;background:var(--c4);display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:10px 5%}
+.merek{color:var(--c1);font-size:1.5rem;text-decoration:none;margin-right:auto}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{color:#fff;text-decoration:none;padding:4px 10px;border-radius:20px}
+nav a.aktif{background:var(--c1);color:var(--gelap)}
+#tombolMenu{display:none}
+main{max-width:1050px;margin:auto;padding:24px 5%;min-height:70vh}
+.hero{text-align:center;background:var(--c2);padding:56px 24px 32px;border-radius:50% 50% 16px 16px/140px 140px 16px 16px;border:6px double var(--c4)}
+.hero h1{font-size:clamp(2rem,6vw,3.5rem);margin:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.kartu{background:#fff;border-top:5px solid var(--c2);border-radius:10px;padding:16px;margin-bottom:12px;overflow-wrap:anywhere}
+.grid .kartu{margin:0}
+.kartu img{width:100%;border-radius:8px;max-height:240px;object-fit:cover}
+.teks{white-space:pre-line}
+.ingat{background:var(--c1);border-left:8px solid var(--c4);padding:12px 16px;border-radius:8px;margin:16px 0}
+button{font:inherit;background:var(--c4);color:#fff;border:0;border-radius:8px;padding:7px 14px;cursor:pointer;margin:2px}
+button.aktif{background:var(--c1);color:var(--gelap)}
+input,select,textarea{font:inherit;width:100%;padding:8px;border:1px solid var(--c3);border-radius:6px;margin:4px 0}
+textarea{min-height:90px}
+.kalender{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}
+.kalender div{background:#fff;border-radius:6px;padding:8px 0}
+.kalender .acara{background:var(--c2);font-weight:700}
+.kalender .hari-ini{outline:3px solid var(--c4)}
+.tabel{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:#fff}
+th,td{padding:8px;border-bottom:1px solid var(--c2);text-align:left}
+th{background:var(--c1)}
+.arab{font-family:Amiri,serif;font-size:1.7rem;direction:rtl;text-align:right;line-height:2.1}
+.jam{font-size:4rem;font-family:Alegreya,serif;text-align:center}
+footer{background:var(--c4);color:#fff;text-align:center;padding:20px}
+#rahasia{background:none;opacity:.25;margin-left:8px}
+dialog{border:3px solid var(--c4);border-radius:12px;width:min(360px,92vw)}
+@media(max-width:760px){
+ #tombolMenu{display:block}
+ nav{display:none;width:100%}
+ nav.buka{display:flex}
+}
