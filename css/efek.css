@@ -1,0 +1,31 @@
+/* Tema "code editor". Hapus link file ini di index.html untuk kembali ke tema terang */
+body{background:#1e2419 radial-gradient(#6A795D55 1px,transparent 1px) 0 0/24px 24px;color:#e8ead8}
+h1,h2,h3,.merek,nav a,button,.jam,th,small{font-family:'JetBrains Mono',Consolas,monospace}
+h2{font-size:1.35rem;color:var(--c1)}
+h2::before{content:"// ";color:var(--c3)}
+header,footer{background:#141810;border-color:var(--c4)}
+header{border-bottom:2px solid var(--c4)}
+nav a{font-size:.85rem}
+.merek::before{content:"<"}
+.merek::after{content:" />"}
+.hero{background:#283022;border:2px solid var(--c3)}
+.hero h1{color:var(--c1)}
+.hero h1::before{content:"> ";color:var(--c3)}
+.hero h1::after,#kursor-ketik{content:"_";animation:kedip 1s steps(1) infinite}
+@keyframes kedip{50%{opacity:0}}
+.kartu,.kalender div,table,dialog{background:#283022;color:#e8ead8}
+.kartu{border:1px solid var(--c4);border-top:5px solid var(--c2)}
+.kartu:hover{border-color:var(--c1)}
+input,select,textarea{background:#141810;color:#e8ead8}
+.ingat,th{color:var(--gelap)}
+.kalender .acara{background:var(--c2);color:var(--gelap)}
+/* Pengikut kursor */
+.titik,.cincin{position:fixed;left:0;top:0;pointer-events:none;z-index:99;opacity:0}
+.titik{width:8px;height:8px;margin:-4px;background:var(--c1);border-radius:50%}
+.cincin{width:36px;height:36px;margin:-18px;border:2px solid var(--c2);border-radius:50%;transition:width .2s,height .2s,margin .2s}
+.cincin.besar{width:56px;height:56px;margin:-28px;border-color:var(--c1)}
+.kode{position:fixed;pointer-events:none;z-index:98;color:var(--c2);font:700 14px monospace;animation:hilang .8s forwards}
+@keyframes hilang{to{opacity:0;transform:translateY(24px)}}
+#terminal{width:min(520px,92vw);background:#0f120c;font-family:'JetBrains Mono',monospace}
+#keluaran{white-space:pre-wrap;color:var(--c2)}
+#bukaTerminal{position:fixed;right:14px;bottom:14px;z-index:6;border:1px solid var(--c1)}
